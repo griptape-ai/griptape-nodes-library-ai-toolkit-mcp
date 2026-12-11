@@ -30,7 +30,7 @@ You don't need to clone this repo. `uvx` fetches and runs it.
    {
      "transport": "stdio",
      "command": "uvx",
-     "args": ["--from", "git+https://github.com/shhlife/ai-toolkit-mcp", "ai-toolkit-mcp"],
+     "args": ["--from", "git+https://github.com/griptape-ai/griptape-nodes-library-ai-toolkit-mcp", "ai-toolkit-mcp"],
      "env": { "AI_TOOLKIT_URL": "http://localhost:8675" }
    }
    ```
@@ -43,7 +43,7 @@ off training, then pull the finished LoRA back into a generation flow.
 ### Claude Code
 
 ```bash
-claude mcp add ai-toolkit -- uvx --from git+https://github.com/shhlife/ai-toolkit-mcp ai-toolkit-mcp
+claude mcp add ai-toolkit -- uvx --from git+https://github.com/griptape-ai/griptape-nodes-library-ai-toolkit-mcp ai-toolkit-mcp
 ```
 
 ### Claude Desktop (or any MCP client using `mcpServers` JSON)
@@ -53,7 +53,7 @@ claude mcp add ai-toolkit -- uvx --from git+https://github.com/shhlife/ai-toolki
   "mcpServers": {
     "ai-toolkit": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/shhlife/ai-toolkit-mcp", "ai-toolkit-mcp"]
+      "args": ["--from", "git+https://github.com/griptape-ai/griptape-nodes-library-ai-toolkit-mcp", "ai-toolkit-mcp"]
     }
   }
 }
